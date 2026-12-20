@@ -1,0 +1,53 @@
+
+#myButton1{
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    background-color: blue;
+     font-size: 16px;
+     cursor: pointer;
+
+}
+
+#myButton2{
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    background-color: blueviolet;
+     font-size: 16px;
+     cursor: pointer;
+
+}
+
+
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightskyblue;
+}
+
+
+.copy-box{
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    max-width: 400px;
+    text-align: left;
+    box-shadow: rgba(0, 0, 0, 0.2)
+    background
+}
+
+
+
+h1{
+    color: blue;
+   
+}
+
+h2{
+    color:darkblue
+}
